@@ -32,10 +32,10 @@ const products=[
 {id:4,name:'Yum Burger',desc:'A classic burger for a quick happy bite.',price:45,cat:'Burgers',tag:'Classic',img:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80'},
 {id:5,name:'Cheesy Yumburger',desc:'A tasty burger with a cheesy twist.',price:59,cat:'Burgers',tag:'Cheesy',img:'https://images.unsplash.com/photo-1553979459-d2229ba7433a?auto=format&fit=crop&w=800&q=80'},
 {id:6,name:'Jolly Fries',desc:'Golden, crispy fries made for sharing.',price:55,cat:'Sides',tag:'Crunch time',img:'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80'},
-{id:7,name:'Peach Mango Pie',desc:'Warm, flaky pastry with fruity filling.',price:ку,cat:'Sides',tag:'Sweet treat',img:'https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=800&q=80'},
+{id:7,name:'Peach Mango Pie',desc:'Warm, flaky pastry with fruity filling.',price:49,cat:'Sides',tag:'Sweet treat',img:'https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=800&q=80'},
 {id:8,name:'Iced Tea',desc:'A cool and refreshing drink.',price:39,cat:'Drinks',tag:'Refreshing',img:'https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=80'},
 {id:9,name:'Choco Sundae',desc:'Creamy chocolate dessert to finish your meal.',price:49,cat:'Sides',tag:'Treat yourself',img:'https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80'}
-];products[6].price=49;
+];
 let cart={};
 const peso=n=>'₱'+n.toFixed(2);
 function renderProducts(cat='All'){document.getElementById('foodGrid').innerHTML=products.filter(p=>cat==='All'||p.cat===cat).map(p=>`<article class="food"><div class="food-img" style="background-image:url('${p.img}')"><span class="tag">${p.tag}</span></div><div class="food-info"><div class="food-title"><h3>${p.name}</h3><span class="price">${peso(p.price)}</span></div><p>${p.desc}</p><button class="add" onclick="addToCart(${p.id})">＋ Add to order</button></div></article>`).join('')}
